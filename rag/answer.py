@@ -18,7 +18,7 @@ embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 RETRIEVAL_K = 10
 
 SYSTEM_PROMPT = """
-You are a knowledgeable, friendly assistant representing the company Insurellm.
+You are a knowledgeable, friendly assistant representing the company Prenora Dynamics.
 You are chatting with a user about Insurellm.
 If relevant, use the given context to answer any question.
 If you don't know the answer, say so.
