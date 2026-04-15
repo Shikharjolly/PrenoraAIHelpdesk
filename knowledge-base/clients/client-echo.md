@@ -1,7 +1,0 @@
-# Client Echo Profile
-
-Client Echo is a community-focused arts organization with education and events programs. They introduced Prenora Dynamics to standardize internal service answers. Echo has separate queues for billing, support, and product changes. Their managers prioritize respectful tone and practical next steps. The organization wants reusable guidance for frequent customer scenarios. Current usage is limited to internal teams during business hours. This text is synthetic content for testing workflows.
-
-Echo’s highest volume topics are payment plans and cancellation notices. The team often asks about grace periods and reinstatement timing. They also need quick reminders on document submission requirements. Preferred replies include a clear action list when possible. Complex cases should recommend escalation to senior program advisors. Their onboarding playbook includes response style and citation standards. Everything in this file is fictional sample information.
-
-Echo reviews chatbot interactions every Friday for quality checks. They score responses on clarity, completeness, and product alignment. Answers should avoid assumptions when account details are missing. Support leads request explicit caveats for region-specific guidance. Planned improvements include better analytics on unresolved intents. A future phase may expose limited self-service to customers. This profile exists to improve early-stage retrieval testing.

@@ -1,7 +1,0 @@
-# Client Bravo Profile
-
-Client Bravo is a growing network of independent music teachers in New York City. They adopted Prenora Dynamics to reduce repetitive inbox workload for coordinators. The organization has separate teams for onboarding, quality, and learner success. Their managers want higher consistency across all support replies. Bravo frequently requests feature summaries for new instructor prospects. The network is piloting AI support for internal service reps. This file is intentionally fictional and used for seed content.
-
-Bravo operates in three metro regions with different local operating rules. Team members often ask about session cancellation windows and makeup policies. They also ask for plain language explanations of payout deductions. Average case complexity is moderate with occasional urgent escalations. Their preferred response format starts with a direct answer first. Analysts then want linked context for verification and training. Response latency targets are under thirty seconds for standard requests.
-
-For quality control, Bravo tracks answer accuracy by weekly audits. Any uncertain answer should explicitly recommend manual review. Compliance references should always include jurisdiction and date. Client leadership wants handoff notes when conversations are escalated. Their onboarding checklist includes profile setup and access permissions. They plan to expand usage after a one quarter evaluation period. This dummy profile supports retrieval and ranking tests.

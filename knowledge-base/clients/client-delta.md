@@ -1,7 +1,0 @@
-# Client Delta Profile
-
-Client Delta is a sports analytics partner focused on semi-professional leagues. The team uses Prenora Dynamics for faster internal product support. Delta has ten analysts and a centralized operations desk. Their questions often involve model inputs and prediction confidence ranges. Leaders want answers that are precise and easy to audit. They are currently in a controlled pilot with selected users. This document is dummy text for knowledge-base seeding.
-
-Delta operates across multiple sports categories and seasonal calendars. Common inquiries include model refresh timing and data quality thresholds. The client also requests guidance on benchmark interpretation for forecasts. Their preferred output format includes a short recommendation and rationale. Urgent cases must be flagged with immediate escalation instructions. They maintain a rotating on-call schedule for complex issues. The data here is fabricated for testing purposes.
-
-Delta measures success by reduced handling time and fewer follow-ups. Weekly reviews compare assisted versus manual response quality. The team wants uncertainty phrased clearly without sounding unhelpful. Compliance-sensitive topics should always include internal product references. Documentation standards require date stamps on major guidance updates. A second rollout phase will include branch offices next quarter. This profile supports retrieval diversity during development.
